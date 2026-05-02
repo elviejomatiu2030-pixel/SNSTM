@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardianes del Corazón del Mundo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Guardianes del Corazón del Mundo</h1>
+        <p>Sierra Nevada de Santa Marta</p>
+    </header>
+
+    <main id="carousel-container">
+        <!-- Sección 1: Introducción -->
+        <section class="slide active">
+            <div class="content">
+                <h2>El Corazón del Mundo</h2>
+                <p>La Sierra Nevada es un centro espiritual sagrado que mantiene el equilibrio del universo. Para los pueblos ancestrales, aquí late la vida de la Tierra.</p>
+                <button onclick="nextSlide()">Empezar Recorrido</button>
+            </div>
+        </section>
+
+        <!-- Sección 2: Comunidades -->
+        <section class="slide">
+            <div class="content">
+                <h2>Las 4 Comunidades</h2>
+                <div class="grid-etnias">
+                    <article><h3>Kogui</h3><p>Guardianes de la "Línea Negra" y el orden sagrado.</p></article>
+                    <article><h3>Wiwa</h3><p>Sabiduría y danza. Ven la Sierra como un ser vivo.</p></article>
+                    <article><h3>Arhuaco</h3><p>Líderes políticos y protectores del territorio.</p></article>
+                    <article><h3>Kankuamo</h3><p>La "cuarta pata" que sostiene el equilibrio.</p></article>
+                </div>
+                <button onclick="nextSlide()">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Sección 3: Juego Mejorado -->
+        <section class="slide" id="game-section">
+            <div class="content">
+                <h2>Desafío de Sabiduría Ancestral</h2>
+                <div id="quiz-box">
+                    <div id="question-header">
+                        <span id="question-number">Pregunta 1 de 5</span>
+                    </div>
+                    <p id="question-text">Cargando pregunta...</p>
+                    <div id="options-container" class="options-grid">
+                        <!-- Las opciones aparecerán aquí automáticamente -->
+                    </div>
+                    <div id="game-feedback"></div>
+                </div>
+                
+                <!-- Pantalla de resultados (oculta al inicio) -->
+                <div id="result-screen" style="display:none;">
+                    <h3>¡Recorrido Finalizado!</h3>
+                    <p id="final-score"></p>
+                    <button onclick="restartGame()">Intentar de nuevo</button>
+                    <button class="home-btn" onclick="goToStart()">Volver al Inicio</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
